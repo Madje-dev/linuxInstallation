@@ -7,5 +7,6 @@ sudo dnf install glew-devel glfw-devel glm-devel
 sudo dnf install meson ninja-build gtk3-devel
 sudo dnf install akmod-nvidia
 sudo dnf install gnome-tweaks
+sudo dnf install gnome-tweaks
 
 
