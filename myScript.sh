@@ -1,3 +1,4 @@
+sudo dnf upgrade --refresh
 sudo dnf install libreoffice
 sudo dnf install code
 sudo dnf install mesa-libGL mesa-libGLU mesa-dri-drivers
