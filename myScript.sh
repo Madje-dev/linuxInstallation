@@ -33,5 +33,5 @@ sudo dnf install gnome-shell-extension-clipboard-indicator
 sudo dnf install gnome-shell-extension-cpu-power-manager
 sudo dnf install gnome-shell-extension-ding
 sudo dnf install g++
-
+sudo dnf upgrade --refresh
 
